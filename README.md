@@ -12,9 +12,9 @@ A modern Flask web app to scrape, analyze, and visualize the sentiment of news a
 
 <table>
 <tr>
-  <td width="180" align="center" bgcolor="#FFEE58"><b>🔎 Analyze Any News Site</b></td>
-  <td width="180" align="center" bgcolor="#81C784"><b>📊 Live Sentiment Trends</b></td>
-  <td width="180" align="center" bgcolor="#BA68C8"><b>🏷️ Smart Categorization</b></td>
+  <td width="180" align="center" bgcolor="#FFEE58"><b> Analyze Any News Site</b></td>
+  <td width="180" align="center" bgcolor="#81C784"><b> Live Sentiment Trends</b></td>
+  <td width="180" align="center" bgcolor="#BA68C8"><b> Smart Categorization</b></td>
 </tr>
 </table>
 
@@ -103,19 +103,5 @@ python app.py
     ├── results.html
     └── sources.html
 ```
-
----
-
-## 📝 License
-
-Licensed under the MIT License.  
-See [`LICENSE`](LICENSE) for details.
-
----
-
-## 👤 Author
-
-[**mithilmitmpl**](https://github.com/mithilmitmpl)  
-Open an [issue](https://github.com/mithilmitmpl/news-sentiment-analyzer_new/issues) for questions & suggestions!
 
 ---
